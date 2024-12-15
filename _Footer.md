@@ -1,7 +1,13 @@
-- [Changelog](https://github.com/adelpro/open-mushaf-native/blob/main/CHANGELOG.md)
+# Footer
 
-- [Releases](https://github.com/adelpro/open-mushaf-native/releases)
+## 🔗 Quick Links
+- [Home](../Home)
+- [Getting Started](../Getting-Started)
+- [API Documentation](../API-Documentation)
 
-- [Contributing](https://github.com/adelpro/open-mushaf-native/blob/main/CONTRIBUTING.md)
+## 📄 License
+This project is licensed under the **[MIT License](../LICENSE)**.
 
-- [Licence](https://github.com/adelpro/open-mushaf-native/blob/main/LICENSE)
+## 🛠️ Support and Feedback
+- Found a bug? [Open an Issue](../issues)
+- Have a question? Join the [Discussions](../discussions)
