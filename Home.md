@@ -33,14 +33,4 @@ Use the sidebar to explore the following pages:
 - [Usage Guide](./Usage-Guide)  
 - [Screenshots](./Screenshots)  
 - [Contributing](./Contributing)  
-- [FAQ](./FAQ)
-
----
-
-## Footer  
-
-- 📄 [Changelog](https://github.com/adelpro/open-mushaf-native/blob/main/CHANGELOG.md)  
-- 🚀 [Releases](https://github.com/adelpro/open-mushaf-native/releases)  
-- 🤝 [Contributing](https://github.com/adelpro/open-mushaf-native/blob/main/CONTRIBUTING.md)  
-- 📜 [License](https://github.com/adelpro/open-mushaf-native/blob/main/LICENSE)  
 
