@@ -1,5 +1,3 @@
----
-
 ## Footer  
 
 - 📄 [Changelog](https://github.com/adelpro/open-mushaf-native/blob/main/CHANGELOG.md)  
