@@ -45,7 +45,7 @@ Customize your app experience with an accessible and minimalist settings page.
 ![Navigation](https://raw.githubusercontent.com/adelpro/open-mushaf-native/main/screenshots/navigation.png)
 
 ### Description
-Gesture-based navigation makes switching between pages fast and easy.
+Fast navigation makes switching between pages fast and easy.
 
 ---
 
@@ -54,4 +54,4 @@ Gesture-based navigation makes switching between pages fast and easy.
 ![Search](https://raw.githubusercontent.com/adelpro/open-mushaf-native/main/screenshots/search.png)
 
 ### Description
-Search for specific Ayahs or Suras with advanced filters for better precision.
+Search for specific page, Ayas or Suras with advanced filters for better precision.
